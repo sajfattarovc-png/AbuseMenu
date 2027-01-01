@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "AbuseMenu"
-include(":app")
+include(":app", ":trainer")
