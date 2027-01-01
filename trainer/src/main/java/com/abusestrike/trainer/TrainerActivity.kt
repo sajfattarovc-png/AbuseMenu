@@ -1,6 +1,7 @@
 package com.abusestrike.trainer
 
 import android.app.Activity
+import android.content.Context
 import android.os.Bundle
 import android.graphics.Canvas
 import android.graphics.Color
@@ -16,11 +17,11 @@ class TrainerActivity : Activity() {
         window.decorView.systemUiVisibility =
             View.SYSTEM_UI_FLAG_FULLSCREEN or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION or
             View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
-        setContentView(TrainerView())
+        setContentView(TrainerView(this))
     }
 }
 
-private class TrainerView : View( /* context supplied below */ android.app.Activity()) {
+private class TrainerView(context: Context) : View(context) {
     private val p = Paint(Paint.ANTI_ALIAS_FLAG)
     private var score = 0
     private var shots = 0
